@@ -1,3 +1,24 @@
+Demo
+
+
+
+
+
+https://github.com/user-attachments/assets/08fe95aa-c1c8-48ea-a0eb-f13903a62736
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Stock Prediction ML
 
 Full-stack demo: **Next.js** UI, **FastAPI** API, **Yahoo Finance** data (with mock fallback), baseline **Pandas** “predictions” for experimentation.

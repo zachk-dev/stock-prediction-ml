@@ -1,0 +1,17 @@
+# Python
+api/.venv/
+api/__pycache__/
+**/__pycache__/
+*.py[cod]
+.env
+api/.env
+
+# Node
+web/node_modules/
+web/.next/
+web/.env.local
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

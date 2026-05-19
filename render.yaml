@@ -1,0 +1,19 @@
+# Deploy the API on Render: https://render.com/docs/blueprint-spec
+# Dashboard → New → Blueprint → connect this repo (root directory = repo root).
+services:
+  - type: web
+    name: stock-prediction-api
+    runtime: docker
+    dockerfilePath: ./api/Dockerfile
+    dockerContext: ./api
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: MARKET_DATA_PROVIDER
+        value: auto
+      - key: MARKET_DATA_FALLBACK_TO_MOCK
+        value: "true"
+      - key: CORS_ORIGINS
+        sync: false
+      - key: CORS_ORIGIN_REGEX
+        value: https://.*\.vercel\.app
